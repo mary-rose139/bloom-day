@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.mybloomday_app.twa",
+        "sha256_cert_fingerprints": ["10:0B:CD:2D:AC:ED:0F:5F:53:73:B5:58:CF:A8:C0:E6:00:50:F2:9F:3B:08:E5:F3:3D:82:17:3E:36:DE:81:71"]
+      }
+    }]
